@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Data Driven Task 01",
+        "description": "Testing task with high priority",
+        "status": "TODO",
+        "priority": "HIGH",
+        "labels": ["Testing"]
+    },
+    {
+        "title": "Data Driven Task 02",
+        "description": "Testing task with medium priority",
+        "status": "TODO",
+        "priority": "MEDIUM",
+        "labels": ["Automation"]
+    },
+    {
+        "title": "Data Driven Task 03",
+        "description": "Testing task with low priority",
+        "status": "TODO",
+        "priority": "LOW",
+        "labels": ["CCP"]
+    }
+]
